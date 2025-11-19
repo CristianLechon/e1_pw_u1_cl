@@ -1,0 +1,39 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+p::before{
+    content: attr(type);
+    display: block;
+}
+
+.formulario {
+    border: 1px solid black;
+    background: aqua;
+    border-radius: 5px;
+    padding: 20px;
+
+}
+
+.boton {
+    display: flex;
+    justify-content: center;
+}
+
+#id_boton {
+    padding: 10px 25px;
+    border: none;
+}
+
+.tabla{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#id_t{
+   padding: 30px; 
+}
